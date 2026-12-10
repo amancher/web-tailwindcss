@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+        integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://fonts.googleapis.com/css2?family=Aleo:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet" />
+    <title>HotBeans Web</title>
+    <meta name="description" content="HotBeans Web" />
+    <meta name="keywords" content="HotBeans Web" />
+    <meta name="author" content="HotBeans Web" />
+</head>
+
+<body class="bg-color-white text-color-gray tracking-wider font-Aleo w-full">
+
+    <!-- header and nave bar -->
+    <header class=" top-0 bg-color-accent sticky z-50 p-5">
+        <nav class="container flex justify-between items-center bg-color-accent">
+            <div class="py-5 text-color-primary-dark font-bold text-3xl hover:text-color-accent2 ease-in duration-200">
+                <a href="index.html">
+                    HotBeans<span
+                        class="text-color-primary-light bg-color-primary-dark rounded-tr-lg rounded-bl-lg p-1 hover:text-color-accent2 ease-in duration-200">Web</span>
+                </a>
+            </div>
+            <div>
+                <ul class="hidden lg:flex items-center space-x-6 text-color-white uppercase">
+                    <li><a href="index.html" class="hover:text-color-primary-dark ease-in duration-200">Home</a></li>
+                    <li><a href="company_profile.html"
+                            class="hover:text-color-primary-dark ease-in duration-200">Company Profile</a></li>
+                    <li><a href="trainee.html" class="hover:text-color-primary-dark ease-in duration-200">Trainee
+                            Profile</a></li>
+                    <li><a href="careers.html" class="hover:text-color-primary-dark ease-in duration-200">Careers</a>
+                    </li>
+                    <li><a href="courses.html" class="hover:text-color-primary-dark ease-in duration-200">Courses</a>
+                    </li>
+                    <li><a href="blog.html" class="hover:text-color-primary-dark ease-in duration-200">Blog</a>
+                    </li>
+                    <li><a href="contact.html" class="hover:text-color-primary-dark ease-in duration-200">Contact</a>
+                    </li>
+
+                    <li><button onclick="document.location='applications.html'"
+                            class="bg-color-primary-dark px-9 py-3 text-white font-bold rounded-md hover:bg-transparent hover:border-color-primary-dark hover:text-color-primary-dark hover:outline hover:outline-offset-0">Apply</button>
+                    </li>
+                </ul>
+            </div>
+            <!-- Mobile screen nav -->
+            <div id="hamburger"
+                class="lg:hidden cursor-pointer text-color-white z-50 hover:text-color-primary-dark ease-in duration-200">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+            <div id="menu"
+                class=" hidden bg-color-accent2 h-[100vh] absolute inset-0 text-color-primary-light rounded-b-3xl uppercase">
+                <ul class="h-full grid place-items-center py-3">
+                    <li><a id="hLink" href="index.html"
+                            class="hover:text-color-primary-dark ease-in duration-200">Home</a>
+                    </li>
+                    <li><a id="hLink" href="company_profile.html"
+                            class="hover:text-color-primary-dark ease-in duration-200">Company Profile</a></li>
+                    <li><a id="hLink" href="trainee.html"
+                            class="hover:text-color-primary-dark ease-in duration-200">Trainee Profile</a></li>
+                    <li><a id="hLink" href="careers.html"
+                            class="hover:text-color-primary-dark ease-in duration-200">Careers</a></li>
+                    <li><a id="hLink" href="applications.html"
+                            class="hover:text-color-primary-dark ease-in duration-200">Applications Form</a></li>
+                    <li><a id="hLink" href="courses.html"
+                            class="hover:text-color-primary-dark ease-in duration-200">Courses</a></li>
+                    <li><a id="hLink" href="blog.html"
+                            class="hover:text-color-primary-dark ease-in duration-200">Blog</a></li>
+                    <li><a id="hLink" href="contact.html"
+                            class="hover:text-color-primary-dark ease-in duration-200">Contact</a></li>
+
+                    <li><button onclick="document.location='applications.html'"
+                            class="bg-color-primary-dark px-9 py-3 rounded-md capitalize font-bold text-color-white hover:opacity-60 ease-in duration-200">Apply</button>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="">
+
+        <!-- Blog section -->
+        <section id="blog">
+            <div class="container py-20">
+                <div class="text-center m-auto mb-20 md:w-1/2">
+                    <h4 class="font-bold text-color-primary-dark mb-4">Stay Ahead of the Curve</h4>
+                    <h1 class="title mb-4">Discover Web & Mobile App Trends Shaping the Future</h1>
+                </div>
+                <div class="grid gap-5 md:grid-cols-2 lg:grid-cols-3 ">
+                    <!-- blog-no 1 -->
+                    <div class="p-3">
+                        <div class="lg:h-[20vh] rounded-xl scale-100 overflow-hidden">
+                            <img src="./image/blog1.jpg" alt="latest news"
+                                class="lg:h-full w-full hover:scale-125 transition duration-300 ease-in-out">
+                        </div>
+                        <div>
+                            <div class="flex items-center gap-5 py-5">
+                                <p>13 June 2024</p>
+                                <p>3 min read</p>
+                            </div>
+                            <a href="#blog"
+                                class="text-2xl font-bold underline hover:text-color-primary-dark hover:no-underline">The
+                                Rise of Serverless Architecture</a>
+                            <p class="leading-relaxed my-5">Gone are the days of managing complex servers! Serverless
+                                architecture allows developers to focus on code while the cloud takes care of the
+                                infrastructure. This translates to faster development times, increased scalability, and
+                                ...</p>
+
+                            <a href="#blog"
+                                class="inline-block font-bold hover:text-color-primary-dark transition-all duration-300 ease-in-out">
+                                <span class="tracking-wider capitalize underline hover:no-underline">Read more</span>
+                            </a>
+                        </div>
+                    </div>
+                    <!-- blog-no 2 -->
+                    <div class="p-3">
+                        <div class="lg:h-[20vh] rounded-xl scale-100 overflow-hidden">
+                            <img src="./image/blog2.png" alt="latest news"
+                                class="lg:h-full w-full hover:scale-125 transition duration-300 ease-in-out">
+                        </div>
+                        <div>
+                            <div class="flex items-center gap-5 py-5">
+                                <p>13 June 2024</p>
+                                <p>3 min read</p>
+                            </div>
+                            <a href="#blog"
+                                class="text-2xl font-bold underline hover:text-color-primary-dark hover:no-underline">The
+                                Era of Progressive Web Apps (PWAs)</a>
+                            <p class="leading-relaxed my-5">PWAs offer the best of both worlds: the functionality of a
+                                native app with the accessibility of a website. PWAs can be installed on a user's home
+                                screen, work offline, and provide a seamless user experience. ...</p>
+
+                            <a href="#blog"
+                                class="inline-block font-bold hover:text-color-primary-dark transition-all duration-300 ease-in-out">
+                                <span class="tracking-wider capitalize underline hover:no-underline">Read more</span>
+                            </a>
+                        </div>
+                    </div>
+                    <!-- blog-no 3 -->
+                    <div class="p-3">
+                        <div class="lg:h-[20vh] rounded-xl scale-100 overflow-hidden">
+                            <img src="./image/blog3.png" alt="latest news"
+                                class="lg:h-full w-full hover:scale-125 transition duration-300 ease-in-out">
+                        </div>
+                        <div>
+                            <div class="flex items-center gap-5 py-5">
+                                <p>13 June 2024</p>
+                                <p>3 min read</p>
+                            </div>
+                            <a href="#blog"
+                                class="text-2xl font-bold underline hover:text-color-primary-dark hover:no-underline">Voice
+                                Search Optimization is Booming</a>
+                            <p class="leading-relaxed my-5">With the rise of smart speakers and voice assistants like
+                                Alexa and Siri, voice search is no longer a
+                                futuristic fantasy. Optimizing your website for voice queries is crucial to ensure users
+                                ...</p>
+
+                            <a href="#blog"
+                                class="inline-block font-bold hover:text-color-primary-dark transition-all duration-300 ease-in-out">
+                                <span class="tracking-wider capitalize underline hover:no-underline">Read more</span>
+                            </a>
+                        </div>
+                    </div>
+                    <!-- blog-no 4 -->
+                    <div class="p-3">
+                        <div class="lg:h-[20vh] rounded-xl scale-100 overflow-hidden">
+                            <img src="./image/blog4.jpg" alt="latest news"
+                                class="lg:h-full w-full hover:scale-125 transition duration-300 ease-in-out">
+                        </div>
+                        <div>
+                            <div class="flex items-center gap-5 py-5">
+                                <p>13 June 2024</p>
+                                <p>3 min read</p>
+                            </div>
+                            <a href="#blog"
+                                class="text-2xl font-bold underline hover:text-color-primary-dark hover:no-underline">AI
+                                as Your Superpower</a>
+                            <p class="leading-relaxed my-5">Imagine having an AI assistant that can suggest best
+                                practices, identify potential bugs, or even write unit tests! AI tools can empower
+                                developers to work faster, smarter, and with fewer errors. This translates to a more...
+                            </p>
+
+                            <a href="#blog"
+                                class="inline-block font-bold hover:text-color-primary-dark transition-all duration-300 ease-in-out">
+                                <span class="tracking-wider capitalize underline hover:no-underline">Read more</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technology section -->
+        <section class="technology bg-cyan-100">
+            <div class="container py-10">
+                <div class="text-center m-auto mb-10 md:w-1/2">
+                    <h4 class="font-bold text-color-primary-dark mb-4">________________</h4>
+                    <h1 class="title">Technologies We Use</h1>
+                </div>
+                <!-- logo -->
+                <div class="mt-8">
+                    <div class="flex items-center justify-between flex-wrap">
+                        <img src="./image/html5.png" alt="D"
+                            class="h-20 w-20 rounded-full p-1 m-3 cursor-pointer hover:border hover:border-solid hover:border-color-primary-dark animate-bounce hover:animate-spin">
+                        <img src="./image/css3.png" alt="J"
+                            class="h-20 w-20 rounded-full p-1 m-3 cursor-pointer hover:border hover:border-solid hover:border-color-primary-dark animate-bounce hover:animate-spin">
+                        <img src="./image/react.png" alt="He"
+                            class="h-20 w-20 rounded-full p-1 m-3 cursor-pointer hover:border hover:border-solid hover:border-color-primary-dark animate-bounce hover:animate-spin">
+                        <img src="./image/javascript.png" alt="L"
+                            class="h-20 w-20 rounded-full p-1 m-3 cursor-pointer hover:border hover:border-solid hover:border-color-primary-dark animate-bounce hover:animate-spin">
+                        <img src="./image/python.png" alt="lu"
+                            class="h-20 w-20 rounded-full p-1 m-3 cursor-pointer hover:border hover:border-solid hover:border-color-primary-dark animate-bounce hover:animate-spin">
+                        <img src="./image/sass.png" alt="lu"
+                            class="h-20 w-20 rounded-full p-1 m-3 cursor-pointer hover:border hover:border-solid hover:border-color-primary-dark animate-bounce hover:animate-spin">
+                        <img src="./image/Adobe Creative Cloud.png" alt="L"
+                            class="h-20 w-20 rounded-full p-1 m-3 cursor-pointer hover:border hover:border-solid hover:border-color-primary-dark animate-bounce hover:animate-spin">
+                        <img src="./image/jquery.png" alt="lu"
+                            class="h-20 w-20 rounded-full p-1 m-3 cursor-pointer hover:border hover:border-solid hover:border-color-primary-dark animate-bounce hover:animate-spin">
+                        <img src="./image/SSL Secured.png" alt="lu"
+                            class="h-20 w-20 rounded-full p-1 m-3 cursor-pointer hover:border hover:border-solid hover:border-color-primary-dark animate-bounce hover:animate-spin">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- footer section -->
+        <section id="footer">
+            <div class="bg-color-accent relative">
+                <div class="container py-10">
+                    <div class="grid gap-10 md:grid-cols-3 pb-5">
+                        <div class="space-y-6 px-5">
+                            <div
+                                class=" text-color-primary-dark font-bold text-3xl hover:text-color-accent2 ease-in duration-200">
+                                <a href="#home">HotBeans<span
+                                        class="text-color-primary-light bg-color-primary-dark rounded-tr-lg rounded-bl-lg p-1 hover:text-color-accent2 ease-in duration-200">Web</span></a>
+                            </div>
+                            <p class="leading-relaxed text-color-white px-5">HotBeans Web is a web development agency
+                                dedicated to delivering high-quality services that meet our clients needs and budgets.
+                                Our experiewnced team uses the latest technologies to create everything from simple
+                                websites to full E-Commerce solutions.</p>
+
+
+                        </div>
+                        <div class="flex justify-between md:justify-around">
+                            <div class="space-y-6 px-5">
+                                <h4 class="font-bold text-lg text-color-primary-dark">Quick Links</h4>
+                                <ul class="space-y-3">
+                                    <li class="text-color-primary-light hover:text-color-primary-dark"><a
+                                            href="index.html">Home</a></li>
+                                    <li class="text-color-primary-light hover:text-color-primary-dark"><a
+                                            href="company_profile.html">Company Profile</a></li>
+                                    <li class="text-color-primary-light hover:text-color-primary-dark"><a
+                                            href="trainee.html">Trainee Profile</a></li>
+                                    <li class="text-color-primary-light hover:text-color-primary-dark"><a
+                                            href="applications.html">Applications Form</a></li>
+                                    <li class="text-color-primary-light hover:text-color-primary-dark"><a
+                                            href="courses.html">Course</a></li>
+                                    <li class="text-color-primary-light hover:text-color-primary-dark"><a
+                                            href="contact.html">Contact</a></li>
+                                </ul>
+                            </div>
+                            <div class="space-y-6 px-5">
+                                <h4 class="font-bold text-lg text-color-primary-dark">More</h4>
+                                <ul class="space-y-3">
+                                    <li class="text-color-primary-light hover:text-color-primary-dark"><a
+                                            href="blog.html">Blog</a></li>
+                                    <li class="text-color-primary-light hover:text-color-primary-dark"><a
+                                            href="index.html">Accessibility</a></li>
+                                    <li class="text-color-primary-light hover:text-color-primary-dark"><a
+                                            href="careers.html">Careers</a></li>
+                                    <li class="text-color-primary-light hover:text-color-primary-dark"><a
+                                            href="index.html">FAQs</a></li>
+                                    <li class="text-color-primary-light hover:text-color-primary-dark"><a
+                                            href="index.html">Terms
+                                            & Conditions</a></li>
+                                    <li class="text-color-primary-light hover:text-color-primary-dark"><a
+                                            href="index.html">Privacy</a></li>
+
+                                </ul>
+
+                            </div>
+                        </div>
+                        <div class="space-y-5 px-3">
+                            <h4 class="font-bold text-lg text-color-primary-dark">Subscribe to our newsletter</h4>
+                            <p class="leading-relaxed text-color-white px-5">Sign up for our weekly newsletter and
+                                get the latest news, articles, and resources delivered to your inbox.</p>
+                            <div class="flex items-center pl-5">
+                                <input type="text"
+                                    class="bg-color-primary-light text-color-gray p-2 w-3/4 py-2 rounded-l-md focus:outline-none"
+                                    placeholder="Enter Your Email">
+                                <button type="submit"
+                                    class="bg-color-primary-dark py-2 px-4 lg:px-5 lg:py-2 test-sm rounded-r-md group/item hover:bg-slate-100 ...">
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </button>
+                            </div>
+                            <h4 class="font-bold text-lg text-color-primary-dark">Follow Us</h4>
+                            <div
+                                class="flex flex-row items-center justify-center gap-9 text-2xl md:px-5 md:text-xl lg:text-3xl">
+                                <i
+                                    class="fa-brands fa-facebook-f cursor-pointer text-color-white hover:text-color-primary-dark"></i>
+                                <i
+                                    class="fa-brands fa-youtube cursor-pointer text-color-white hover:text-color-primary-dark"></i>
+                                <i
+                                    class="fa-brands fa-x-twitter cursor-pointer text-color-white hover:text-color-primary-dark"></i>
+                                <i
+                                    class="fa-brands fa-instagram cursor-pointer text-color-white hover:text-color-primary-dark"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- footer line and copyright -->
+                    <div class="w-full flex justify-center pt-4 border-t border-color-primary-dark">
+                        <p class="text-color-white font-extralight text-sm hover:text-color-primary-light">2024 &copy;
+                            HotBeans Web. All Rights Reserved.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- javaScript -->
+    <script>
+
+        //Top Menu sticky and mobile menu on top of content
+
+        const navbar = document.querySelector('header');
+
+        window.onscroll = () => {
+            if (window.scrollY > 100) {
+                navbar.classList.add('bg-color-accent');
+                navbar.classList.add('border-b');
+                navbar.classList.add('border-color-primary-dark');
+            } else {
+                navbar.classList.remove('bg-color-accent2');
+                navbar.classList.remove('border-b');
+                navbar.classList.remove('border-color-primary-dark');
+            }
+        }
+
+
+        //Mobile menu hamburger
+        const hamburger = document.querySelector('#hamburger');
+        const menu = document.querySelector('#menu');
+        const hLink = document.querySelectorAll('#hLink');
+        const faSolid = document.querySelector(".fa-solid");
+
+        hamburger.addEventListener("click", () => {
+            menu.classList.toggle('hidden');
+            faSolid.classList.toggle('fa-xmark')
+        })
+        hLink.forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.toggle('hidden');
+                faSolid.classList.toggle('fa-xmark')
+            })
+        })
+        // testimonials
+        const userTexts = document.getElementsByClassName("user-text");
+        const userPics = document.getElementsByClassName("user-pic");
+
+        function showReview() {
+            for (userPic of userPics) {
+                userPic.classList.remove("active-pic");
+            }
+            for (userText of userTexts) {
+                userText.classList.remove("active-text")
+            }
+
+            let i = Array.from(userPics).indexOf(event.target);
+
+            userPics[i].classList.add('active-pic');
+            userTexts[i].classList.add('active-text');
+
+
+        }
+    </script>
+</body>
+
+</html>

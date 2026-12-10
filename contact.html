@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+        integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://fonts.googleapis.com/css2?family=Aleo:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet" />
+    <title>HotBeans Web</title>
+</head>
+
+<body class="bg-color-white text-color-gray tracking-wider font-Aleo w-full">
+
+    <!-- header and nave bar -->
+    <header class=" top-0 bg-color-accent sticky z-50 p-5">
+        <nav class="container flex justify-between items-center bg-color-accent">
+            <div class="py-5 text-color-primary-dark font-bold text-3xl hover:text-color-accent2 ease-in duration-200">
+                <a href="index.html">
+                    HotBeans<span
+                        class="text-color-primary-light bg-color-primary-dark rounded-tr-lg rounded-bl-lg p-1 hover:text-color-accent2 ease-in duration-200">Web</span>
+                </a>
+            </div>
+            <div>
+                <ul class="hidden lg:flex items-center space-x-6 text-color-white uppercase">
+                    <li><a href="index.html" class="hover:text-color-primary-dark ease-in duration-200">Home</a></li>
+                    <li><a href="company_profile.html" class="hover:text-color-primary-dark ease-in duration-200">Company Profile</a></li>
+                    <li><a href="trainee.html" class="hover:text-color-primary-dark ease-in duration-200">Trainee Profile</a></li>
+                    <li><a href="careers.html" class="hover:text-color-primary-dark ease-in duration-200">Careers</a></li>
+                    <li><a href="courses.html" class="hover:text-color-primary-dark ease-in duration-200">Courses</a></li>
+                    <li><a href="blog.html" class="hover:text-color-primary-dark ease-in duration-200">Blog</a>
+                    </li>
+                    <li><a href="contact.html" class="hover:text-color-primary-dark ease-in duration-200">Contact</a></li>
+
+                    <li><button onclick="document.location='applications.html'"
+                            class="bg-color-primary-dark px-9 py-3 text-white font-bold rounded-md hover:bg-transparent hover:border-color-primary-dark hover:text-color-primary-dark hover:outline hover:outline-offset-0">Apply</button>
+                    </li>
+                </ul>
+            </div>
+            <!-- Mobile screen nav -->
+            <div id="hamburger"
+                class="lg:hidden cursor-pointer text-color-white z-50 hover:text-color-primary-dark ease-in duration-200">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+            <div id="menu"
+                class=" hidden bg-color-accent2 h-[100vh] absolute inset-0 text-color-primary-light rounded-b-3xl uppercase">
+                <ul class="h-full grid place-items-center py-3">
+                    <li><a id="hLink" href="index.html" class="hover:text-color-primary-dark ease-in duration-200">Home</a>
+                    </li>
+                    <li><a id="hLink" href="company_profile.html"
+                            class="hover:text-color-primary-dark ease-in duration-200">Company Profile</a></li>
+                    <li><a id="hLink" href="trainee.html"
+                                class="hover:text-color-primary-dark ease-in duration-200">Trainee Profile</a></li>
+                            <li><a id="hLink" href="careers.html"
+                            class="hover:text-color-primary-dark ease-in duration-200">Careers</a></li>
+                            <li><a id="hLink" href="applications.html" class="hover:text-color-primary-dark ease-in duration-200">Applications Form</a></li>
+                    <li><a id="hLink" href="courses.html"
+                            class="hover:text-color-primary-dark ease-in duration-200">Courses</a></li>
+                    <li><a id="hLink" href="blog.html" class="hover:text-color-primary-dark ease-in duration-200">Blog</a></li>
+                    <li><a id="hLink" href="contact.html"
+                            class="hover:text-color-primary-dark ease-in duration-200">Contact</a></li>
+
+                    <li><button onclick="document.location='applications.html'"
+                            class="bg-color-primary-dark px-9 py-3 rounded-md capitalize font-bold text-color-white hover:opacity-60 ease-in duration-200">Apply</button>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="">
+
+
+        <section id="contact">
+            <div class="container py-20 p-3">
+                <div class="text-center m-auto mb-20 md:w-1/2">
+                    <h4 class="font-bold text-color-primary-dark mb-4">Take The First Step Forward</h4>
+                    <h1 class="title">Get In Touch</h1>
+                </div>
+
+                <form action="https://api.web3forms.com/submit" method="POST" class="mx-auto mt-16 max-w-xl sm:mt-20">
+                    <input type="hidden" name="access_key" value="d3fde06f-7074-4111-a958-97f26f542822" />
+                    <input type="hidden" name="subject" value="New Submission from your Website" />
+                    <input type="checkbox" name="botcheck" id="" style="display: none;" />
+                
+                    <div class="grid grid-cols-1 gap-x-8 gap-y-6 sm:grid-cols-2">
+                      <div>
+                        <label for="first-name" class="block text-sm font-semibold leading-6 text-color-gray">First name</label>
+                        <div class="mt-2.5">
+                          <input type="text" name="first-name" id="first-name" autocomplete="given-name" class="block w-full rounded-md border-0 px-3.5 py-2 text-color-gray shadow-sm ring-1 ring-inset ring-color-primary-dark placeholder:text-color-gray focus:ring-2 focus:ring-inset focus:ring-color-primary-dark sm:text-sm sm:leading-6">
+                        </div>
+                      </div>
+                      <div>
+                        <label for="last-name" class="block text-sm font-semibold leading-6 text-color-gray">Last name</label>
+                        <div class="mt-2.5">
+                          <input type="text" name="last-name" id="last-name" autocomplete="family-name" class="block w-full rounded-md border-0 px-3.5 py-2 text-color-gray shadow-sm ring-1 ring-inset ring-gray-300 placeholder:text-gray-400 focus:ring-2 focus:ring-inset focus:ring-indigo-600 sm:text-sm sm:leading-6">
+                        </div>
+                      </div>
+                      <div class="sm:col-span-2">
+                        <label for="company" class="block text-sm font-semibold leading-6 text-color-gray">Company</label>
+                        <div class="mt-2.5">
+                          <input type="text" name="company" id="company" autocomplete="organization" class="block w-full rounded-md border-0 px-3.5 py-2 text-color-gray shadow-sm ring-1 ring-inset ring-gray-300 placeholder:text-gray-400 focus:ring-2 focus:ring-inset focus:ring-indigo-600 sm:text-sm sm:leading-6">
+                        </div>
+                      </div>
+                      <div class="sm:col-span-2">
+                        <label for="email" class="block text-sm font-semibold leading-6 text-color-gray">Email</label>
+                        <div class="mt-2.5">
+                          <input type="email" name="email" id="email" autocomplete="email" placeholder="you@company.com" required class="block w-full rounded-md border-0 px-3.5 py-2 text-color-gray shadow-sm ring-1 ring-inset ring-gray-300 placeholder:text-gray-400 focus:ring-2 focus:ring-inset focus:ring-orange-600 sm:text-sm sm:leading-6">
+                        </div>
+                      </div>
+                      <div class="sm:col-span-2">
+                        <label for="phone-number" class="block text-sm font-semibold leading-6 text-color-gray">Phone number</label>
+                        <div class="relative mt-2.5">
+                          <div class="absolute inset-y-0 left-0 flex items-center">
+                            <label for="country" class="sr-only">Country</label>
+                            <select id="country" name="country" class="h-full rounded-md border-0 bg-transparent bg-none py-0 pl-4 pr-9 text-gray-400 focus:ring-2 focus:ring-inset focus:ring-color-primary-dark sm:text-sm">
+                                <option>UK</option>
+                                <option>US</option>
+                            </select>
+                            <svg class="pointer-events-none absolute right-3 top-0 h-full w-5 text-gray-400" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                              <path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd" />
+                            </svg>
+                          </div>
+                          <input type="tel" name="phone-number" id="phone-number" autocomplete="tel" class="block w-full rounded-md border-0 px-3.5 py-2 pl-20 text-color-primary-dark shadow-sm ring-1 ring-inset ring-gray-300 placeholder:text-gray-400 focus:ring-2 focus:ring-inset focus:ring-color-primary-dark sm:text-sm sm:leading-6">
+                        </div>
+                      </div>
+                      <div class="sm:col-span-2">
+                        <label for="message" class="block text-sm font-semibold leading-6 text-color-gray">Message</label>
+                        <div class="mt-2.5">
+                          <textarea name="message" id="message" rows="4" class="block w-full rounded-md border-0 px-3.5 py-2 text-color-gray shadow-sm ring-1 ring-inset ring-gray-300 placeholder:text-color-gray focus:ring-2 focus:ring-inset focus:ring-color-primary-dark sm:text-sm sm:leading-6"></textarea>
+                        </div>
+                      </div>
+                      <div class="flex gap-x-4 sm:col-span-2">
+                        <div class="flex h-6 items-center">
+                          <button type="button" class="flex w-8 flex-none cursor-pointer rounded-full bg-color-primary-dark p-px ring-1 ring-inset ring-color-accent2/5 transition-colors duration-200 ease-in-out focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-color-primary-dark" role="switch" aria-checked="false" aria-labelledby="switch-1-label">
+                            <span class="sr-only">Agree to policies</span>
+                            <span aria-hidden="true" class="h-4 w-4 translate-x-3.5 transform rounded-full bg-white shadow-sm ring-1 ring-gray-900/5 transition duration-200 ease-in-out"></span>
+                          </button>
+                        </div>
+                        <label class="text-sm leading-6 text-color-gray" id="switch-1-label">
+                          By selecting this, you agree to our
+                          <a href="#" class="font-semibold text-color-primary-dark">privacy&nbsp;policy</a>.
+                        </label>
+                      </div>
+                    </div>
+                    <div class="mt-10">
+                      <button type="submit" class="bg-color-primary-dark px-9 py-3 text-white font-bold rounded-md hover:bg-transparent hover:border-color-primary-dark hover:text-color-primary-dark hover:outline hover:outline-offset-0">Submit</button>
+                    </div>
+                  </form>
+            </div>
+        </section>
+        
+        <!-- Technology section -->
+        <section class="technology bg-cyan-100">
+            <div class="container py-10">
+   
+                <div class="mt-8">
+                    <div class="flex items-center justify-between flex-wrap">
+                        <div class="text-center m-auto mb-20 md:w-1/2">
+                            <h4 class="font-bold text-color-primary-dark mb-4">Visit us</h4>
+                           
+                            <h1 class="title"> <a href="index.html">
+                                HotBeans<span
+                                    class="text-color-primary-light bg-color-primary-dark rounded-tr-lg rounded-bl-lg p-1 hover:text-color-accent2 ease-in duration-200">Web</span>
+                            </a></h1>
+                            <p class="leading-relaxed">
+                                111 Belmoree street <br>
+                                London <br>
+                                SW8 2JY <br>
+                                Phone: 02099999999 <br>
+                                Email: info@hotbeansweb.co.uk <br>
+                                www.hotbeansweb.co.uk
+                        </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+<!-- footer section -->
+        <section id="footer">
+            <div class="bg-color-accent relative">
+                <div class="container py-10">
+                    <div class="grid gap-10 md:grid-cols-3 pb-5">
+                        <div class="space-y-6 px-5">
+                            <div
+                                class=" text-color-primary-dark font-bold text-3xl hover:text-color-accent2 ease-in duration-200">
+                                <a href="#home">HotBeans<span
+                                        class="text-color-primary-light bg-color-primary-dark rounded-tr-lg rounded-bl-lg p-1 hover:text-color-accent2 ease-in duration-200">Web</span></a>
+                            </div>
+                            <p class="leading-relaxed text-color-white px-5">HotBeans Web is a web development agency
+                                dedicated to delivering high-quality services that meet our clients needs and budgets.
+                                Our experiewnced team uses the latest technologies to create everything from simple
+                                websites to full E-Commerce solutions.</p>
+
+
+                        </div>
+                        <div class="flex justify-between md:justify-around">
+                            <div class="space-y-6 px-5">
+                                <h4 class="font-bold text-lg text-color-primary-dark">Quick Links</h4>
+                                <ul class="space-y-3">
+                                    <li class="text-color-primary-light hover:text-color-primary-dark"><a
+                                            href="index.html">Home</a></li>
+                                    <li class="text-color-primary-light hover:text-color-primary-dark"><a
+                                            href="company_profile.html">Company Profile</a></li>
+                                        <li class="text-color-primary-light hover:text-color-primary-dark"><a
+                                                href="trainee.html">Trainee Profile</a></li>
+                                    <li class="text-color-primary-light hover:text-color-primary-dark"><a
+                                            href="applications.html">Applications Form</a></li>
+                                    <li class="text-color-primary-light hover:text-color-primary-dark"><a
+                                            href="courses.html">Course</a></li>
+                                    <li class="text-color-primary-light hover:text-color-primary-dark"><a
+                                            href="contact.html">Contact</a></li>
+                                </ul>
+                            </div>
+                            <div class="space-y-6 px-5">
+                                <h4 class="font-bold text-lg text-color-primary-dark">More</h4>
+                                <ul class="space-y-3">
+                                    <li class="text-color-primary-light hover:text-color-primary-dark"><a
+                                            href="blog.html">Blog</a></li>
+                                    <li class="text-color-primary-light hover:text-color-primary-dark"><a
+                                            href="index.html">Accessibility</a></li>
+                                    <li class="text-color-primary-light hover:text-color-primary-dark"><a
+                                            href="careers.html">Careers</a></li>
+                                    <li class="text-color-primary-light hover:text-color-primary-dark"><a
+                                            href="index.html">FAQs</a></li>
+                                    <li class="text-color-primary-light hover:text-color-primary-dark"><a
+                                            href="index.html">Terms
+                                            & Conditions</a></li>
+                                    <li class="text-color-primary-light hover:text-color-primary-dark"><a
+                                            href="index.html">Privacy</a></li>
+
+                                </ul>
+
+                            </div>
+                        </div>
+                        <div class="space-y-5 px-3">
+                            <h4 class="font-bold text-lg text-color-primary-dark">Subscribe to our newsletter</h4>
+                            <p class="leading-relaxed text-color-white px-5">Sign up for our weekly newsletter and
+                                get the latest news, articles, and resources delivered to your inbox.</p>
+                            <div class="flex items-center pl-5">
+                                <input type="text"
+                                    class="bg-color-primary-light text-color-gray p-2 w-3/4 py-2 rounded-l-md focus:outline-none"
+                                    placeholder="Enter Your Email">
+                                <button type="submit"
+                                    class="bg-color-primary-dark py-2 px-4 lg:px-5 lg:py-2 test-sm rounded-r-md group/item hover:bg-slate-100 ...">
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </button>
+                            </div>
+                            <h4 class="font-bold text-lg text-color-primary-dark">Follow Us</h4>
+                            <div
+                                class="flex flex-row items-center justify-center gap-9 text-2xl md:px-5 md:text-xl lg:text-3xl">
+                                <i
+                                    class="fa-brands fa-facebook-f cursor-pointer text-color-white hover:text-color-primary-dark"></i>
+                                <i
+                                    class="fa-brands fa-youtube cursor-pointer text-color-white hover:text-color-primary-dark"></i>
+                                <i
+                                    class="fa-brands fa-x-twitter cursor-pointer text-color-white hover:text-color-primary-dark"></i>
+                                <i
+                                    class="fa-brands fa-instagram cursor-pointer text-color-white hover:text-color-primary-dark"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- footer line and copyright -->
+                    <div class="w-full flex justify-center pt-4 border-t border-color-primary-dark">
+                        <p class="text-color-white font-extralight text-sm hover:text-color-primary-light">2024 &copy;
+                            HotBeans Web. All Rights Reserved.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- javaScript -->
+    <script>
+
+        //Top Menu sticky and mobile menu on top of content
+
+        const navbar = document.querySelector('header');
+
+        window.onscroll = () => {
+            if (window.scrollY > 100) {
+                navbar.classList.add('bg-color-accent');
+                navbar.classList.add('border-b');
+                navbar.classList.add('border-color-primary-dark');
+            } else {
+                navbar.classList.remove('bg-color-accent2');
+                navbar.classList.remove('border-b');
+                navbar.classList.remove('border-color-primary-dark');
+            }
+        }
+
+
+        //Mobile menu hamburger
+        const hamburger = document.querySelector('#hamburger');
+        const menu = document.querySelector('#menu');
+        const hLink = document.querySelectorAll('#hLink');
+        const faSolid = document.querySelector(".fa-solid");
+
+        hamburger.addEventListener("click", () => {
+            menu.classList.toggle('hidden');
+            faSolid.classList.toggle('fa-xmark')
+        })
+        hLink.forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.toggle('hidden');
+                faSolid.classList.toggle('fa-xmark')
+            })
+        })
+        // testimonials
+        const userTexts = document.getElementsByClassName("user-text");
+        const userPics = document.getElementsByClassName("user-pic");
+
+        function showReview() {
+            for (userPic of userPics) {
+                userPic.classList.remove("active-pic");
+            }
+            for (userText of userTexts) {
+                userText.classList.remove("active-text")
+            }
+
+            let i = Array.from(userPics).indexOf(event.target);
+
+            userPics[i].classList.add('active-pic');
+            userTexts[i].classList.add('active-text');
+
+
+        }
+
+
+        //Contact form 
+
+
+  const form = document.getElementById('form');
+  const result = document.getElementById('result');
+  
+  form.addEventListener('submit', function(e) {
+      const formData = new FormData(form);
+      e.preventDefault();
+  
+      const object = Object.fromEntries(formData);
+      const json = JSON.stringify(object);
+  
+      result.innerHTML = "Please wait..."
+  
+      fetch('https://api.web3forms.com/submit', {
+              method: 'POST',
+              headers: {
+                  'Content-Type': 'application/json',
+                  'Accept': 'application/json'
+              },
+              body: json
+          })
+          .then(async (response) => {
+            let json = await response.json();
+            if (response.status == 200) {
+              result.innerHTML = json.message;
+              result.classList.remove("text-gray-500");
+              result.classList.add("text-green-500");
+            } else {
+              console.log(response);
+              result.innerHTML = json.message;
+              result.classList.remove("text-gray-500");
+              result.classList.add("text-red-500");
+            }
+          })
+          .catch((error) => {
+            console.log(error);
+            result.innerHTML = "Something went wrong!";
+          })
+          .then(function() {
+              form.reset();
+              setTimeout(() => {
+                  result.style.display = "none";
+              }, 3000);
+          });
+  });
+    </script>
+</body>
+
+</html>
